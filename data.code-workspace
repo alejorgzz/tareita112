@@ -1,0 +1,22 @@
+{
+	"folders": [
+		{
+			"path": "../docker-compose-lamp-master/data"
+		},
+		{
+			"path": "../docker-compose-lamp-master/logs"
+		},
+		{
+			"path": "../docker-compose-lamp-master/www"
+		},
+		{
+			"path": "../docker-compose-lamp-master/.github"
+		},
+		{
+			"path": "../docker-compose-lamp-master/bin"
+		},
+		{
+			"path": "../docker-compose-lamp-master/config"
+		}
+	]
+}
